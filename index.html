@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Overture du Lotus</title>
+  <link rel="icon" type="image/png" href="images/logoLotus.jpeg">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Lotus</h1>
+  <div class="panneau">
+    <label for="tx">x <input id="tx" type="range" min="0" max="800" value="400"> <output id="tx-v"></output></label>
+    <label for="ty">y <input id="ty" type="range" min="0" max="600" value="300"> <output id="ty-v"></output></label>
+    <label for="angle">angle <input id="angle" type="range" min="-180" max="180" value="0"> <output id="angle-v"></output></label>
+    <label for="echelle">échelle <input id="echelle" type="range" min="0.2" max="3" step="0.05" value="1"> <output id="echelle-v"></output></label>
+  </div>
+  <canvas id="canvas" width="800" height="600"></canvas>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
